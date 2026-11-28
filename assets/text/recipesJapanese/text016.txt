@@ -1,0 +1,15 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 16
+★ Iwana frito ★
+Ingredientes (4 porciones)
+4 peces iwana; harina de maíz, cantidad
+ necesaria; sal, pimienta y limón.
+
+Preparación
+1. Filetea cada pez en tres partes.
+   Sazona con sal y pimienta y deja
+   reposar un momento.
+2. Cubre ambos lados con harina de maíz.
+3. Frie hasta que quede crujiente y
+   dorado.
+4. Sirve con limón. [TEXTEND]

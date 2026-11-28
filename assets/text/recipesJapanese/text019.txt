@@ -1,0 +1,17 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 19
+★ ALMEJAS AL VINO BLANCO ★
+Ingredientes (2 porciones)
+Unas 15 almejas; 1 diente de ajo;
+1 cucharadita de tomillo y 1 de oregano;
+sal, pimienta, mantequilla y vino blanco.
+
+Preparación
+1. Pica el ajo. Derrite mantequilla
+   en una sartén y sofrie a fuego bajo.
+2. Agrega las almejas y la mitad de
+   las hierbas.
+3. Incorpora vino blanco, sal y pimienta.
+   Tapa y cocina al vapor hasta que
+   se abran las almejas.
+4. Mezcla con el resto de las hierbas. [TEXTEND]

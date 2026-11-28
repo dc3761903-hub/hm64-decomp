@@ -1,0 +1,4 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 35
+# Fragmento binario original preservado sin traducción; no es texto legible.
+[RAWBYTES:3c01153fe3f96a7922728a05]

@@ -58,3 +58,6 @@ undefined_funcs_auto.txt
 !/config/jp/common_bss.ld
 !/tools/build
 /tools/build/mkldscript
+
+# Include Japanese recipe text source files
+!assets/text/recipesJapanese/*.txt

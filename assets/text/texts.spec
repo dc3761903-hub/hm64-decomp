@@ -37,6 +37,18 @@ beginseg
 endseg
 
 beginseg
+    name "recipesJapaneseText"
+    flags RAW
+    include "build/assets/text/recipesJapaneseText.bin.o"
+endseg
+
+beginseg
+    name "recipesJapaneseTextIndex"
+    flags RAW
+    include "build/assets/text/recipesJapaneseTextIndex.bin.o"
+endseg
+
+beginseg
     name "festivalOverlaySelectionsText"
     flags RAW
     include "build/assets/text/festivalOverlaySelectionsText.bin.o"

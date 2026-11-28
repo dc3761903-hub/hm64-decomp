@@ -1,0 +1,28 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 3
+★ SOPA DE TOMATE ★
+Ingredientes (4 porciones)
+2 tomates; un poco de perejil;
+1 taza de jugo de tomate; 1/2 cebolla;
+3 cubitos de caldo concentrado;
+mantequilla, harina, sal y pimienta;
+azúcar y nuez moscada.
+
+Preparación
+1. Pela los tomates, quita las semillas
+   y córtalos en cubitos de 1 cm.
+   Reserva un poco para decorar.
+2. Pica la cebolla. Sofriela con 3
+   cucharadas de mantequilla hasta que
+   quede transparente. Añade 3 cucharadas
+   de harina y remueve hasta dorar,
+   sin dejar que se queme.
+3. Incorpora el tomate y sofrie. Cuando
+   este bien mezclado, agrega el jugo de
+   tomate y 3 tazas de agua. Cocina
+   a fuego bajo unos 10 minutos.
+4. Añade el caldo concentrado, un poco
+   de sal y pimienta, 2 cucharaditas de
+   azúcar y una pizca de nuez moscada.
+5. Sirve y decora con el tomate reservado
+   y perejil. [TEXTEND]

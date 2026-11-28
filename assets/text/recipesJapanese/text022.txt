@@ -1,0 +1,15 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 22
+★ MEZCLA JAPONESA DE VERDURAS PEGAJOSAS ★
+Ingredientes
+Hongos nameko, natto, ñame japonés,
+okra, mentsuyu y alga kombu salada,
+en cantidades al gusto.
+
+Preparación
+1. Ralla el ñame, remueve bien el natto
+   y corta la okra en rodajas.
+2. Mezcla todo con los hongos nameko.
+   Sazona con una pizca de kombu salada
+   y un poco de mentsuyu.
+3. Sirve sobre arroz. [TEXTEND]

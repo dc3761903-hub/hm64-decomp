@@ -1,0 +1,23 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 4
+★ BUÑUELOS DE MAÍZ ★
+Ingredientes (4 porciones)
+4 mazorcas de maíz;
+2 claras de huevo;
+30 g de harina; una pizca de sal;
+aceite para freir.
+
+Preparación
+1. Hierve las mazorcas y desgranalas.
+2. Mezcla los granos con la harina
+   y la sal.
+3. En otro recipiente bate las claras
+   hasta que queden firmes. Incorpora
+   la mitad a la mezcla de maíz y une
+   con una espatula.
+4. Agrega esa mezcla al resto de las
+   claras. Remueve suavemente para no
+   perder el aire del batido.
+5. Toma porciones con una cuchara,
+   déjalas caer en aceite caliente y
+   frie hasta que esten doradas. [TEXTEND]

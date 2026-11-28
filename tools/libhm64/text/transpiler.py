@@ -32,7 +32,7 @@ REVERSE_CONTROL_CODES = {v: k for k, v in CONTROL_CODES.items()}
 
 CONTROL_CODE_PATTERN = re.compile(r'\[([A-Z_0-9]+)(?::([A-Za-z_0-9]+))?\]')
 
-RAW_CHAR_PATTERN = re.compile(r'\[CHAR:0x([0-9A-Fa-f]{2})(?:→0x[0-9A-Fa-f]{2})?\]')
+RAW_CHAR_PATTERN = re.compile(r"\[CHAR:(?:0x)?([0-9A-Fa-f]{2,4})(?:→(?:0x)?[0-9A-Fa-f]{2,4})?\]")
 RAW_WORD_PATTERN = re.compile(r'\[WORD:0x([0-9A-Fa-f]{4})\]')
 RAWBYTES_PATTERN = re.compile(r'\[RAWBYTES:([0-9A-Fa-f]+)\]')
 BLOCK_END_PATTERN = re.compile(r'\[BLOCK_END:([0-9A-Fa-f]+)\]')
@@ -54,10 +54,16 @@ class TextEncoder:
 
     def __init__(self, modding: bool = False):
         self.verbose = False
-        self.auto_linebreak = modding  # True for modding, False for matching
-        self.line_width = 16  # Default to main dialogue box width
-        self.auto_textend = True  # Default enabled for user friendliness
+        self.auto_linebreak = modding
+        self.line_width = 16
+        self.auto_textend = True
         self.modding = modding
+
+        # Configuración base para evitar heredar metadatos
+        # de un archivo de texto anterior.
+        self._base_auto_linebreak = self.auto_linebreak
+        self._base_line_width = self.line_width
+        self._base_auto_textend = self.auto_textend
 
     def encode_text(self, text: str, metadata: dict = None) -> bytes:
         """
@@ -70,6 +76,11 @@ class TextEncoder:
         Returns:
             Encoded bytes ready to be written to ROM
         """
+
+        # Restaurar configuración base antes de procesar cada texto.
+        self.auto_linebreak = self._base_auto_linebreak
+        self.line_width = self._base_line_width
+        self.auto_textend = self._base_auto_textend
 
         # Apply metadata settings if provided
         if metadata:
@@ -205,8 +216,12 @@ class TextEncoder:
                 param_str = match.group(2)
 
                 # Check for gamevar macros first (e.g., [PLAYER_NAME] -> INSERT_GAMEVAR:00)
-                if control_name in GAMEVAR_MACRO_TO_INDEX:
-                    gamevar_index = GAMEVAR_MACRO_TO_INDEX[control_name]
+                if control_name in GAMEVAR_MACRO_TO_INDEX or re.fullmatch(r'GAMEVAR_[0-9A-F]{2}', control_name):
+                    if control_name in GAMEVAR_MACRO_TO_INDEX:
+                        gamevar_index = GAMEVAR_MACRO_TO_INDEX[control_name]
+                    else:
+                        gamevar_index = int(control_name[8:], 16)
+
                     codes.append(7)  # INSERT_GAMEVAR control code
                     codes.append(('param1', gamevar_index))
 
@@ -650,6 +665,7 @@ class TextTranspiler:
         encoder = TextEncoder(modding=self.modding_mode)
         encoder.verbose = self.verbose
         encoder.auto_textend = auto_textend
+        encoder._base_auto_textend = auto_textend
 
         # Compile all text segments
         segments: List[Tuple[int, bytes]] = []

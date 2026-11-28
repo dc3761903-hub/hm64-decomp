@@ -1,0 +1,18 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 27
+★ PANQUEQUES DE PAPA ★
+Ingredientes (4 panqueques)
+1 papa grande (200 g); 5 cucharadas
+ de harina; 1 cucharadita de polvo
+ para hornear; 1 cucharada de azúcar;
+1 huevo; mermelada o jarabe de maple,
+al gusto.
+
+Preparación
+1. Pela y ralla la papa.
+2. Mezclala con la harina, el azúcar,
+   el polvo para hornear y el huevo.
+3. Derrite un poco de mantequilla en
+   una sartén. Vierte la mezcla y cocina
+   ambos lados a fuego medio-bajo.
+4. Sirve con mermelada o jarabe. [TEXTEND]

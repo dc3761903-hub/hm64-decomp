@@ -240,6 +240,29 @@ CHAR_MAP: Dict[int, str] = {
 
 
 # Control codes
+
+# Spanish-language and guillemet glyphs in unused font slots.
+CHAR_MAP.update({
+    0x2A2: 'á',  # glyph 663
+    0x2A3: 'é',  # glyph 664
+    0x2A4: 'í',  # glyph 665
+    0x2A5: 'ó',  # glyph 666
+    0x2A6: 'ú',  # glyph 667
+    0x2A7: 'ñ',  # glyph 668
+    0x2A8: 'Á',  # glyph 669
+    0x2A9: 'É',  # glyph 670
+    0x2AA: 'Í',  # glyph 671
+    0x2AB: 'Ó',  # glyph 672
+    0x2AC: 'Ú',  # glyph 673
+    0x2AD: 'Ñ',  # glyph 674
+    0x2AE: 'ü',  # glyph 675
+    0x2AF: 'Ü',  # glyph 676
+    0x2B0: '¿',  # glyph 677
+    0x2B1: '¡',  # glyph 678
+    0x2B2: '«',  # glyph 679
+    0x2B3: '»',  # glyph 680
+})
+
 CONTROL_CODES: Dict[int, str] = {
     0: 'LINEBREAK',
     1: 'SOFTBREAK',
@@ -326,7 +349,7 @@ GAMEVAR_MACRO_TO_INDEX = {v: k for k, v in GAMEVAR_MACROS.items()}
 _REPO_ROOT = Path(__file__).resolve().parents[3]
 CHARACTER_AVATARS_H_PATH = _REPO_ROOT / "src" / "data" / "animation" / "characterAvatars" / "characterAvatars.h"
 
-# `#define DIALOGUE_AVATARS_<NAME> <value>` lines. 
+# `#define DIALOGUE_AVATARS_<NAME> <value>` lines.
 # Strip the `DIALOGUE_AVATARS_` prefix when setting up the DSL macros in
 # .txt files (e.g. [CHARACTER_AVATAR:MARIA_1]
 _DIALOGUE_AVATAR_DEFINE_RE = re.compile(

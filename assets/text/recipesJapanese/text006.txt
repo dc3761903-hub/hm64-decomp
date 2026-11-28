@@ -1,0 +1,23 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 6
+★ PURÉ DE PAPAS ★
+Ingredientes (2 porciones)
+2 papas grandes;
+1 cucharada de mantequilla;
+2 cucharadas de leche;
+sal y pimienta.
+
+Preparación
+1. Hierve las papas desde agua fría
+   hasta que un palillo entre fácilmente.
+2. Mientras aun estan calientes, pelalas
+   y aplastalas con un machacador.
+3. Agrega la mantequilla y la leche.
+   Calienta a fuego bajo y mezcla con
+   una cuchara de madera hasta que quede
+   una preparación suave.
+4. Sazona con sal y pimienta.
+
+Consejo
+La crema de leche en lugar de leche
+aporta una textura y un sabor más suaves. [TEXTEND]

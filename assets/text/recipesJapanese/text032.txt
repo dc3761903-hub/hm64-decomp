@@ -1,0 +1,26 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 32
+★ VINO CALIENTÉ CON ESPECIAS ★
+Ingredientes (5 porciones)
+500 ml de vino tinto; 3 cucharadas
+ de azúcar; 1 naranja; 5 clavos de olor;
+1 rama de canela; un poco de cáscara
+ de limón.
+
+Preparación
+1. Pela la naranja en tiras finas,
+   evitando la parte blanca. Parte la
+   fruta y exprime el jugo.
+2. Pon el azúcar en una olla pequeña.
+   Calienta a fuego medio, moviendo la
+   olla hasta que se vuelva marron.
+3. Cuando salga humo y el caramelo tenga
+   un tono oscuro, agrega el vino de una
+   sola vez.
+4. Añade las cáscaras de naranja y limón,
+   el jugo, la canela y los clavos.
+   Ajusta el azúcar a tu gusto.
+5. Cuando empiece a hervir, enciende
+   con cuidado para que parte del alcohol
+   se evapore. Tapa y apaga el fuego.
+6. Sirve en vasos y decora con limón. [TEXTEND]

@@ -1,0 +1,21 @@
+# MESSAGE_BOX_TYPE: DEFAULT
+# Banco: recipesJapanese; segmento: 1
+★ SOPA FÁCIL DE TOMATE ★
+Ingredientes (2 porciones)
+1 taza de jugo de tomate;
+2/3 de taza de leche;
+1 cucharadita de caldo concentrado;
+sal y pimienta.
+
+Preparación
+1. Vierte el jugo de tomate en una olla
+   y calientalo a fuego medio.
+2. Cuando empiece a hervir, añade el
+   caldo concentrado. Sazona con sal y
+   pimienta y agrega la leche.
+3. Cuando vuelva a hervir, apaga el fuego.
+4. Sirve en tazones.
+
+Consejo
+Sustituye la mitad de la leche por crema
+para obtener una textura más suave. [TEXTEND]

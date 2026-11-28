@@ -266,6 +266,7 @@ TEXTS_DIR := assets/text
 TEXT_BANKS := text1 \
 	library \
 	diary \
+	recipesJapanese \
 	festivalOverlaySelections \
 	letters \
 	levelInteractions \
